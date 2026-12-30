@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "This research software is under development. See AUTHORSHIP.md for pending three-author publication attribution."
+title: "TransformerBench AI: Resource-Aware Transformer Text Classification Research"
+type: software
+authors:
+  - family-names: Gharami
+    given-names: Arun Kumar
+repository-code: "https://github.com/Arungharami/akg-transformer-nlp"
+license: MIT
