@@ -1,6 +1,8 @@
 'use client'
 import {useState,useEffect} from 'react'
 import {scaleLinear} from 'd3-scale'
+import diag from '../../results/pilot/v4/diagnostics.json'
+import matched from '../../results/pilot/v4/matched.json'
 import study from '../../results/pilot/v4/study.json'
 
 type Score={macro_f1:number,accuracy:number,n:number,escalations?:number,fixed?:number,harmed?:number,both_right?:number,both_wrong?:number}
@@ -32,6 +34,7 @@ function Flow({on}:{on:boolean}){
  <strong>{on?'Invoke model B':'Keep model A'}</strong></figure>
 }
 export default function Page(){
+ const [condition,setCondition]=useState<'clean'|'repeat'|'delete'|'swap'>('repeat')
  const [dark,theme]=useState(false),[lab,L]=useState(3),[key,K]=useState('clean'),[method,M]=useState('four')
  const [gain,G]=useState(18),[harm,H]=useState(4),[cut,C]=useState(5),[budget,B]=useState(4),[step,S]=useState(0),[playing,P]=useState(false)
  const [text,T]=useState('My card was declined'),[example,E]=useState(0),[layer,A]=useState(0),[temp,U]=useState(1)
@@ -55,6 +58,14 @@ export default function Page(){
  <section id="research"><small>01 / Measured · BANKING77 · internal pilot</small><h2>Count both sides of a second opinion.</h2>
  <div className="grid md:grid-cols-3 gap-4">{['nb','four','svm'].map(k=><article key={k}><small>{labels[k]}</small><h2>{pct(clean.policies[k].macro_f1)}</h2>Macro F1 · {base[k].mean.toFixed(2)} ms mean</article>)}</div>
  <p>Of {clean.policies.four.escalations} escalations, {clean.policies.four.fixed} fixed errors and {clean.policies.four.harmed} introduced errors. Direct SVM was faster and scored higher. These are classical CPU models. Transformer training is pending.</p></section>
+ <section id="stability"><small>Stress test / Router sensitivity</small>
+ <h2>How much can one split change?</h2>
+ <div className="grid md:grid-cols-2 gap-6"><article>
+ <label>Fixed base models · change the input condition<select value={condition} onChange={e=>setCondition(e.target.value as typeof condition)}><option value="clean">Clean</option><option value="repeat">Repeat 30%</option><option value="swap">Swap 30%</option><option value="delete">Delete 30%</option></select></label>
+ {diag[condition].map(v=>bar('Split '+v.split_seed+' · '+v.calls+' calls',v.calls/clean.policies.four.n))}
+ </article><aside><h3>Same examples, different routing decisions</h3><p>Each bar shows the share of requests sent to the second classifier. Only the allocation of router fitting and tuning examples varied. These are exploratory sensitivity checks.</p>
+ <h3>What if both policies got 250 calls?</h3><p>On repeated characters at 30%, the offline top-250 replay gives {pct(matched.repeat30['250'].four.macro_f1)} F1 for four outcomes and {pct(matched.repeat30['250'].confidence.macro_f1)} for confidence. Both policies need the full batch for this comparison.</p>
+ <a className="underline" download href="/sensitivity.svg">Download split sensitivity figure (SVG)</a></aside></div></section>
  <section id="studio"><small>02 / Educational simulation</small><h2>AI Decision Studio</h2>
  <p>No prediction service is connected. Text stays in your browser and changes only the word count. You supply the outcome probabilities. Costs start at rounded clean CPU means.</p>
  <div className="grid lg:grid-cols-[1fr_1.5fr_1fr] gap-4"><aside><label>Input sketch<input value={text} onChange={e=>T(e.target.value)}/></label>

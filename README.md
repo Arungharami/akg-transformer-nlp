@@ -1,4 +1,10 @@
 # TransformerBench AI — Research Project
+## V4 research preview
+
+[Experiment protocol](docs/V4_EXPERIMENTAL_PROTOCOL.md) · [Colab notebook](notebooks/TAIF_V4_MASTER.ipynb) · [Next.js lab](lab) · [Evidence](results/pilot/v4) · [Limitations](docs/V4_STATUS.json)
+
+The classical pilot favors direct SVM on clean inputs. Compare fixed thresholds with matched call counts before drawing conclusions about routing. The transformer study awaits execution. Earlier milestones are preserved below.
+
 
 **Status:** Classical exploratory pilot executed; final scientific validation pending. No transformer or official-test claims.
 
