@@ -1,0 +1,90 @@
+{
+  "clean": {
+    "confidence": {
+      "ci95": [
+        -0.006507665588888864,
+        0.011578080344427276
+      ],
+      "contrast": "gain minus confidence",
+      "estimate": 0.002559264285042495,
+      "method": "paired stratified example bootstrap; one fitted seed only; exploratory",
+      "resamples": 1000
+    },
+    "fallback": {
+      "ci95": [
+        -0.029522031591414092,
+        -0.0015982589842015857
+      ],
+      "contrast": "gain minus fallback",
+      "estimate": -0.014212586886940382,
+      "method": "paired stratified example bootstrap; one fitted seed only; exploratory",
+      "resamples": 1000
+    }
+  },
+  "swap10": {
+    "confidence": {
+      "ci95": [
+        -0.011368743608053488,
+        0.005019704145149308
+      ],
+      "contrast": "gain minus confidence",
+      "estimate": -0.0029133820105964325,
+      "method": "paired stratified example bootstrap; one fitted seed only; exploratory",
+      "resamples": 1000
+    },
+    "fallback": {
+      "ci95": [
+        -0.02663561754859161,
+        0.0009543716300457119
+      ],
+      "contrast": "gain minus fallback",
+      "estimate": -0.011335283031275623,
+      "method": "paired stratified example bootstrap; one fitted seed only; exploratory",
+      "resamples": 1000
+    }
+  },
+  "swap20": {
+    "confidence": {
+      "ci95": [
+        -0.008559924467637477,
+        0.006975887548804361
+      ],
+      "contrast": "gain minus confidence",
+      "estimate": -0.0008690745164259273,
+      "method": "paired stratified example bootstrap; one fitted seed only; exploratory",
+      "resamples": 1000
+    },
+    "fallback": {
+      "ci95": [
+        -0.01776356648204543,
+        0.012089208552115014
+      ],
+      "contrast": "gain minus fallback",
+      "estimate": -0.0020678870195468546,
+      "method": "paired stratified example bootstrap; one fitted seed only; exploratory",
+      "resamples": 1000
+    }
+  },
+  "swap30": {
+    "confidence": {
+      "ci95": [
+        -0.011231136234399714,
+        0.00837786026739268
+      ],
+      "contrast": "gain minus confidence",
+      "estimate": -0.0007464495702431684,
+      "method": "paired stratified example bootstrap; one fitted seed only; exploratory",
+      "resamples": 1000
+    },
+    "fallback": {
+      "ci95": [
+        -0.021998752669560567,
+        0.008369851074880847
+      ],
+      "contrast": "gain minus fallback",
+      "estimate": -0.005950337491894664,
+      "method": "paired stratified example bootstrap; one fitted seed only; exploratory",
+      "resamples": 1000
+    }
+  }
+}

@@ -53,3 +53,17 @@ python -m experiments.run_banking77_pilot --input data/raw/banking77-train.csv -
 ```
 
 The [GPU pilot notebook](notebooks/00_banking77_transformer_pilot.ipynb) is prepared for Colab; transformer training and routing efficacy have **not** been measured. Use the pinned revision trainer, inspect results, then freeze confirmatory protocol before official testing.
+
+## V3 · When does escalation help?
+
+[Explore the CPU routing study](docs/V3_REPOSITORY_AUDIT.md) · [Paired GPU notebook](notebooks/TAIF_V3.ipynb) · [Roadmap](docs/V3_IMPLEMENTATION_PLAN.md)
+
+Run from the repository root using the original training file described above.
+
+```sh
+python -m experiments.routing_study --input data/raw/banking77-train.csv --output results/local-routing
+python -m experiments.check_routing results/local-routing
+python -m experiments.build_lab
+```
+
+Open website/index.html locally. The viewer reads the reviewed aggregate snapshot in results/pilot/v3 at build time. New runs stay separate. See the notebook for the two-encoder replay. The CPU measurements below apply only to classical models.
