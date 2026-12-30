@@ -1,0 +1,22 @@
+name: Transformer checkpoint smoke
+on:
+  push:
+    branches: ["research/taif-v4-intelligent-inference"]
+    paths: ['experiments/recovery*.py','experiments/train_transformer_pilot.py','.github/workflows/recovery.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cpu-recovery:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: python -m pip install -r requirements-transformers.txt
+      - run: python -m experiments.recovery_smoke
+        env:
+          HF_HUB_OFFLINE: "1"
