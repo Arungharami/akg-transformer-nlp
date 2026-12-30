@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "dataset": "BANKING77",
+  "source": "https://github.com/PolyAI-LDN/task-specific-datasets/blob/master/banking_data/train.csv",
+  "git_blob_sha": "98e2543cf482d0dca7bfb175ebe35d98efad95be",
+  "sha256": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+  "source_license": "CC-BY-4.0",
+  "expected_rows": 10003,
+  "expected_classes": 77,
+  "data_scope": "official train only; exploratory internal holdout",
+  "split_seed": 42,
+  "fractions": {"train": 0.65, "calibration": 0.15, "routing": 0.10, "pilot": 0.10},
+  "seed": 42,
+  "perturbations": {"swap": [0.05, 0.10, 0.20, 0.30], "case": [0.10, 0.30]},
+  "perturbation_seed": 1729,
+  "ece_bins": 15,
+  "max_features": 20000,
+  "min_df": 2,
+  "bootstrap_repeats": 1000,
+  "cpu_threads": 1
+}

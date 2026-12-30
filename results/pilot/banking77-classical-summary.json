@@ -1,0 +1,552 @@
+{
+  "audit": {
+    "classes": 77,
+    "conflicting_rows_removed": 0,
+    "near_duplicate_audit": "pending",
+    "retained_rows": 9999,
+    "same_label_duplicate_rows_removed": 4,
+    "source_rows": 10003,
+    "source_sha256": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b"
+  },
+  "class_names": [
+    "Refund_not_showing_up",
+    "activate_my_card",
+    "age_limit",
+    "apple_pay_or_google_pay",
+    "atm_support",
+    "automatic_top_up",
+    "balance_not_updated_after_bank_transfer",
+    "balance_not_updated_after_cheque_or_cash_deposit",
+    "beneficiary_not_allowed",
+    "cancel_transfer",
+    "card_about_to_expire",
+    "card_acceptance",
+    "card_arrival",
+    "card_delivery_estimate",
+    "card_linking",
+    "card_not_working",
+    "card_payment_fee_charged",
+    "card_payment_not_recognised",
+    "card_payment_wrong_exchange_rate",
+    "card_swallowed",
+    "cash_withdrawal_charge",
+    "cash_withdrawal_not_recognised",
+    "change_pin",
+    "compromised_card",
+    "contactless_not_working",
+    "country_support",
+    "declined_card_payment",
+    "declined_cash_withdrawal",
+    "declined_transfer",
+    "direct_debit_payment_not_recognised",
+    "disposable_card_limits",
+    "edit_personal_details",
+    "exchange_charge",
+    "exchange_rate",
+    "exchange_via_app",
+    "extra_charge_on_statement",
+    "failed_transfer",
+    "fiat_currency_support",
+    "get_disposable_virtual_card",
+    "get_physical_card",
+    "getting_spare_card",
+    "getting_virtual_card",
+    "lost_or_stolen_card",
+    "lost_or_stolen_phone",
+    "order_physical_card",
+    "passcode_forgotten",
+    "pending_card_payment",
+    "pending_cash_withdrawal",
+    "pending_top_up",
+    "pending_transfer",
+    "pin_blocked",
+    "receiving_money",
+    "request_refund",
+    "reverted_card_payment?",
+    "supported_cards_and_currencies",
+    "terminate_account",
+    "top_up_by_bank_transfer_charge",
+    "top_up_by_card_charge",
+    "top_up_by_cash_or_cheque",
+    "top_up_failed",
+    "top_up_limits",
+    "top_up_reverted",
+    "topping_up_by_card",
+    "transaction_charged_twice",
+    "transfer_fee_charged",
+    "transfer_into_account",
+    "transfer_not_received_by_recipient",
+    "transfer_timing",
+    "unable_to_verify_identity",
+    "verify_my_identity",
+    "verify_source_of_funds",
+    "verify_top_up",
+    "virtual_card_not_working",
+    "visa_or_mastercard",
+    "why_verify_identity",
+    "wrong_amount_of_cash_received",
+    "wrong_exchange_rate_for_cash_withdrawal"
+  ],
+  "config": {
+    "bootstrap_repeats": 1000,
+    "cpu_threads": 1,
+    "data_scope": "official train only; exploratory internal holdout",
+    "dataset": "BANKING77",
+    "ece_bins": 15,
+    "expected_classes": 77,
+    "expected_rows": 10003,
+    "fractions": {
+      "calibration": 0.15,
+      "pilot": 0.1,
+      "routing": 0.1,
+      "train": 0.65
+    },
+    "git_blob_sha": "98e2543cf482d0dca7bfb175ebe35d98efad95be",
+    "max_features": 20000,
+    "min_df": 2,
+    "perturbation_seed": 1729,
+    "perturbations": {
+      "case": [
+        0.1,
+        0.3
+      ],
+      "swap": [
+        0.05,
+        0.1,
+        0.2,
+        0.3
+      ]
+    },
+    "schema_version": 1,
+    "seed": 42,
+    "sha256": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+    "source": "https://github.com/PolyAI-LDN/task-specific-datasets/blob/master/banking_data/train.csv",
+    "source_license": "CC-BY-4.0",
+    "split_seed": 42
+  },
+  "config_sha256": "59b9f84b4494b58a0f16cca9ef12907d32a7de6ae0002c22c47539257b687d20",
+  "dataset": "BANKING77",
+  "environment": {
+    "cpu_threads": 1,
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+    "python": "3.12.16",
+    "scikit_learn": "1.8.0",
+    "scipy": "1.17.0"
+  },
+  "implementation_sha256": {
+    "/workspace/scratch/f909d4843ff9/work/experiments/run_banking77_pilot.py": "c4821a8858ca76cee016c1033a7a347c6f02b238c9c67a6ef8b3e575189fa79a",
+    "src/transformerbench/calibration.py": "d6870219069c26124af532ba4623eb6567826a1483a3703d444155ac89ea01ad",
+    "src/transformerbench/data.py": "43ce0888ac40b97154830262b33a5509b5c406c9fee036e656666a3d3f5c8b00",
+    "src/transformerbench/robustness.py": "f03baceffed5f20d58890be6f98960d462c9c80442bd6156b9fd28fad82f2af9"
+  },
+  "limitations": [
+    "single seed",
+    "internal pilot holdout, not official test",
+    "near-duplicate audit pending",
+    "corruption label preservation not manually verified",
+    "no transformer training",
+    "no GPU/electrical energy measurements",
+    "timings specific to this environment"
+  ],
+  "models": [
+    {
+      "fit_seconds": 5.026422508999985,
+      "model": "tfidf-logreg",
+      "scenarios": [
+        {
+          "accuracy": 0.8581418581418582,
+          "calibrated": {
+            "aurc_step": 0.02780823718837407,
+            "brier_multiclass": 0.20943075150508061,
+            "ece": 0.03160131762492345,
+            "mean_confidence": 0.8602522135807866,
+            "nll": 0.503642307693591
+          },
+          "eligible_words": 0,
+          "kind": "clean",
+          "macro_f1": 0.8611060340827635,
+          "macro_precision": 0.8702161828026289,
+          "macro_recall": 0.8608996336068024,
+          "modified_words": 0,
+          "raw_calibration": {
+            "aurc_step": 0.03367138484642015,
+            "brier_multiclass": 0.3321863921480536,
+            "ece": 0.3015134035320086,
+            "mean_confidence": 0.5566284546098496,
+            "nll": 0.9065697632767684
+          },
+          "realized_rate": null,
+          "severity": 0.0
+        },
+        {
+          "accuracy": 0.8571428571428571,
+          "calibrated": {
+            "aurc_step": 0.02814470198117817,
+            "brier_multiclass": 0.20871830387833415,
+            "ece": 0.030683961003193545,
+            "mean_confidence": 0.8592448688197569,
+            "nll": 0.502814068674035
+          },
+          "eligible_words": 5589,
+          "kind": "swap",
+          "macro_f1": 0.8598620326058407,
+          "macro_precision": 0.8688442056873161,
+          "macro_recall": 0.8600932504474781,
+          "modified_words": 104,
+          "raw_calibration": {
+            "aurc_step": 0.034298725602130625,
+            "brier_multiclass": 0.3334613129475483,
+            "ece": 0.3019501973913836,
+            "mean_confidence": 0.5551926597514736,
+            "nll": 0.9094106567064327
+          },
+          "realized_rate": 0.018607979960636966,
+          "severity": 0.05
+        },
+        {
+          "accuracy": 0.8471528471528471,
+          "calibrated": {
+            "aurc_step": 0.03140715494919903,
+            "brier_multiclass": 0.22080765518483741,
+            "ece": 0.02984908381688869,
+            "mean_confidence": 0.8486968465824889,
+            "nll": 0.5471184019843588
+          },
+          "eligible_words": 5589,
+          "kind": "swap",
+          "macro_f1": 0.850399821456938,
+          "macro_precision": 0.8597691219560062,
+          "macro_recall": 0.8497495611599387,
+          "modified_words": 396,
+          "raw_calibration": {
+            "aurc_step": 0.037998205224355965,
+            "brier_multiclass": 0.35041719193589477,
+            "ece": 0.3077734551838913,
+            "mean_confidence": 0.5393793919689557,
+            "nll": 0.960584254402342
+          },
+          "realized_rate": 0.07085346215780998,
+          "severity": 0.1
+        },
+        {
+          "accuracy": 0.7782217782217782,
+          "calibrated": {
+            "aurc_step": 0.05861539375388466,
+            "brier_multiclass": 0.3084258863889985,
+            "ece": 0.042541229021406626,
+            "mean_confidence": 0.8075796241529927,
+            "nll": 0.7874515368349619
+          },
+          "eligible_words": 5589,
+          "kind": "swap",
+          "macro_f1": 0.7791931187531067,
+          "macro_precision": 0.8016483185103265,
+          "macro_recall": 0.7736711702671053,
+          "modified_words": 1172,
+          "raw_calibration": {
+            "aurc_step": 0.07068226896614624,
+            "brier_multiclass": 0.42915796867279526,
+            "ece": 0.2972868506448525,
+            "mean_confidence": 0.48093492757692574,
+            "nll": 1.190551997304454
+          },
+          "realized_rate": 0.20969762032563966,
+          "severity": 0.2
+        },
+        {
+          "accuracy": 0.7282717282717283,
+          "calibrated": {
+            "aurc_step": 0.09302937201628163,
+            "brier_multiclass": 0.3825429397438977,
+            "ece": 0.059451586072996665,
+            "mean_confidence": 0.7748367393948684,
+            "nll": 0.9831404497463133
+          },
+          "eligible_words": 5589,
+          "kind": "swap",
+          "macro_f1": 0.7247864839490423,
+          "macro_precision": 0.7600761348558853,
+          "macro_recall": 0.7178240407035992,
+          "modified_words": 1746,
+          "raw_calibration": {
+            "aurc_step": 0.11208964530825588,
+            "brier_multiclass": 0.4923145973356078,
+            "ece": 0.2874659096620984,
+            "mean_confidence": 0.4408058186096299,
+            "nll": 1.3632595382913706
+          },
+          "realized_rate": 0.31239935587761675,
+          "severity": 0.3
+        },
+        {
+          "accuracy": 0.8581418581418582,
+          "calibrated": {
+            "aurc_step": 0.02780823718837407,
+            "brier_multiclass": 0.20943075150508061,
+            "ece": 0.03160131762492345,
+            "mean_confidence": 0.8602522135807866,
+            "nll": 0.503642307693591
+          },
+          "eligible_words": 12410,
+          "kind": "case",
+          "macro_f1": 0.8611060340827635,
+          "macro_precision": 0.8702161828026289,
+          "macro_recall": 0.8608996336068024,
+          "modified_words": 1291,
+          "raw_calibration": {
+            "aurc_step": 0.03367138484642015,
+            "brier_multiclass": 0.3321863921480536,
+            "ece": 0.3015134035320086,
+            "mean_confidence": 0.5566284546098496,
+            "nll": 0.9065697632767684
+          },
+          "realized_rate": 0.1040290088638195,
+          "severity": 0.1
+        },
+        {
+          "accuracy": 0.8581418581418582,
+          "calibrated": {
+            "aurc_step": 0.02780823718837407,
+            "brier_multiclass": 0.20943075150508061,
+            "ece": 0.03160131762492345,
+            "mean_confidence": 0.8602522135807866,
+            "nll": 0.503642307693591
+          },
+          "eligible_words": 12410,
+          "kind": "case",
+          "macro_f1": 0.8611060340827635,
+          "macro_precision": 0.8702161828026289,
+          "macro_recall": 0.8608996336068024,
+          "modified_words": 3708,
+          "raw_calibration": {
+            "aurc_step": 0.03367138484642015,
+            "brier_multiclass": 0.3321863921480536,
+            "ece": 0.3015134035320086,
+            "mean_confidence": 0.5566284546098496,
+            "nll": 0.9065697632767684
+          },
+          "realized_rate": 0.29879129734085413,
+          "severity": 0.3
+        }
+      ],
+      "temperature": 0.4705268495428579,
+      "warm_cpu_timing": {
+        "mean_ms": 3.9914596266666664,
+        "median_ms": 2.2665555,
+        "p95_ms": 11.566478100000005,
+        "sample_count": 300,
+        "scope": "single text vectorization + classifier decision scores, warm resident; excludes calibration/routing"
+      }
+    },
+    {
+      "fit_seconds": 0.8422566460003509,
+      "model": "tfidf-linear-svm",
+      "scenarios": [
+        {
+          "accuracy": 0.8651348651348651,
+          "calibrated": {
+            "aurc_step": 0.02489758790395826,
+            "brier_multiclass": 0.20290435287074457,
+            "ece": 0.03359133130986816,
+            "mean_confidence": 0.872576437940047,
+            "nll": 0.5345190570504238
+          },
+          "eligible_words": 0,
+          "kind": "clean",
+          "macro_f1": 0.8641742130109754,
+          "macro_precision": 0.8737483159244446,
+          "macro_recall": 0.8655664653744747,
+          "modified_words": 0,
+          "raw_calibration": {
+            "aurc_step": 0.02948975915657808,
+            "brier_multiclass": 0.8810927259801156,
+            "ece": 0.7948878242566724,
+            "mean_confidence": 0.07024704087819272,
+            "nll": 2.8343356253614314
+          },
+          "realized_rate": null,
+          "severity": 0.0
+        },
+        {
+          "accuracy": 0.8641358641358642,
+          "calibrated": {
+            "aurc_step": 0.025354947180534774,
+            "brier_multiclass": 0.2023508755548632,
+            "ece": 0.03491095894565193,
+            "mean_confidence": 0.8719770641958648,
+            "nll": 0.5359384870729073
+          },
+          "eligible_words": 5589,
+          "kind": "swap",
+          "macro_f1": 0.8635884216091562,
+          "macro_precision": 0.8733480061256387,
+          "macro_recall": 0.8647290091798754,
+          "modified_words": 104,
+          "raw_calibration": {
+            "aurc_step": 0.0302084943984401,
+            "brier_multiclass": 0.8814618393236163,
+            "ece": 0.7940727366824224,
+            "mean_confidence": 0.07006312745344166,
+            "nll": 2.837574245339507
+          },
+          "realized_rate": 0.018607979960636966,
+          "severity": 0.05
+        },
+        {
+          "accuracy": 0.8521478521478522,
+          "calibrated": {
+            "aurc_step": 0.028823042368241823,
+            "brier_multiclass": 0.21738213803043208,
+            "ece": 0.04244820270528156,
+            "mean_confidence": 0.860693721824355,
+            "nll": 0.5904002659949956
+          },
+          "eligible_words": 5589,
+          "kind": "swap",
+          "macro_f1": 0.8524924248032685,
+          "macro_precision": 0.8632056856268789,
+          "macro_recall": 0.8541648706861203,
+          "modified_words": 396,
+          "raw_calibration": {
+            "aurc_step": 0.033941911441925716,
+            "brier_multiclass": 0.885099751873803,
+            "ece": 0.7839021707421769,
+            "mean_confidence": 0.06824568140567515,
+            "nll": 2.8713242147837046
+          },
+          "realized_rate": 0.07085346215780998,
+          "severity": 0.1
+        },
+        {
+          "accuracy": 0.7862137862137862,
+          "calibrated": {
+            "aurc_step": 0.054198234274451085,
+            "brier_multiclass": 0.30585329000406875,
+            "ece": 0.048974822563888874,
+            "mean_confidence": 0.816951094739776,
+            "nll": 0.8562437940571804
+          },
+          "eligible_words": 5589,
+          "kind": "swap",
+          "macro_f1": 0.7844093291572155,
+          "macro_precision": 0.7999962995871884,
+          "macro_recall": 0.7853175264819349,
+          "modified_words": 1172,
+          "raw_calibration": {
+            "aurc_step": 0.06439192479104651,
+            "brier_multiclass": 0.8992885847283745,
+            "ece": 0.7245776569899951,
+            "mean_confidence": 0.061636129223791164,
+            "nll": 3.008796065497472
+          },
+          "realized_rate": 0.20969762032563966,
+          "severity": 0.2
+        },
+        {
+          "accuracy": 0.7422577422577422,
+          "calibrated": {
+            "aurc_step": 0.08677923839057035,
+            "brier_multiclass": 0.3758590396650637,
+            "ece": 0.07980932571275468,
+            "mean_confidence": 0.77957795649908,
+            "nll": 1.063762250876501
+          },
+          "eligible_words": 5589,
+          "kind": "swap",
+          "macro_f1": 0.7403151544673743,
+          "macro_precision": 0.7618347982728183,
+          "macro_recall": 0.738995467807136,
+          "modified_words": 1746,
+          "raw_calibration": {
+            "aurc_step": 0.10546416115996804,
+            "brier_multiclass": 0.9080250258443316,
+            "ece": 0.6843455197599307,
+            "mean_confidence": 0.057912222497811604,
+            "nll": 3.101239913688474
+          },
+          "realized_rate": 0.31239935587761675,
+          "severity": 0.3
+        },
+        {
+          "accuracy": 0.8651348651348651,
+          "calibrated": {
+            "aurc_step": 0.02489758790395826,
+            "brier_multiclass": 0.20290435287074457,
+            "ece": 0.03359133130986816,
+            "mean_confidence": 0.872576437940047,
+            "nll": 0.5345190570504238
+          },
+          "eligible_words": 12410,
+          "kind": "case",
+          "macro_f1": 0.8641742130109754,
+          "macro_precision": 0.8737483159244446,
+          "macro_recall": 0.8655664653744747,
+          "modified_words": 1291,
+          "raw_calibration": {
+            "aurc_step": 0.02948975915657808,
+            "brier_multiclass": 0.8810927259801156,
+            "ece": 0.7948878242566724,
+            "mean_confidence": 0.07024704087819272,
+            "nll": 2.8343356253614314
+          },
+          "realized_rate": 0.1040290088638195,
+          "severity": 0.1
+        },
+        {
+          "accuracy": 0.8651348651348651,
+          "calibrated": {
+            "aurc_step": 0.02489758790395826,
+            "brier_multiclass": 0.20290435287074457,
+            "ece": 0.03359133130986816,
+            "mean_confidence": 0.872576437940047,
+            "nll": 0.5345190570504238
+          },
+          "eligible_words": 12410,
+          "kind": "case",
+          "macro_f1": 0.8641742130109754,
+          "macro_precision": 0.8737483159244446,
+          "macro_recall": 0.8655664653744747,
+          "modified_words": 3708,
+          "raw_calibration": {
+            "aurc_step": 0.02948975915657808,
+            "brier_multiclass": 0.8810927259801156,
+            "ece": 0.7948878242566724,
+            "mean_confidence": 0.07024704087819272,
+            "nll": 2.8343356253614314
+          },
+          "realized_rate": 0.29879129734085413,
+          "severity": 0.3
+        }
+      ],
+      "temperature": 0.15794654923703083,
+      "warm_cpu_timing": {
+        "mean_ms": 1.0030662433333333,
+        "median_ms": 0.6798664999999999,
+        "p95_ms": 2.5552237000000004,
+        "sample_count": 300,
+        "scope": "single text vectorization + classifier decision scores, warm resident; excludes calibration/routing"
+      }
+    }
+  ],
+  "paired_clean_macro_f1": {
+    "ci95": [
+      -0.009612805657640344,
+      0.0157606853693911
+    ],
+    "contrast": "tfidf-linear-svm minus tfidf-logreg",
+    "estimate": 0.003068178928211873,
+    "method": "paired stratified example bootstrap; one fitted seed only; exploratory",
+    "resamples": 1000
+  },
+  "scientific_claims": "not final; original test partition unused",
+  "split_manifest_sha256": "4f59287353aad279b2a50440335f674a3bd4887baf5f8efe11ebb3b3fd269aad",
+  "split_sizes": {
+    "calibration": 1499,
+    "pilot": 1001,
+    "routing": 1000,
+    "train": 6499
+  },
+  "status": "exploratory_real_data_pilot"
+}

@@ -1,0 +1,16 @@
+{
+  "dataset": "BANKING77",
+  "creator": "PolyAI",
+  "source": "https://github.com/PolyAI-LDN/task-specific-datasets/tree/master/banking_data",
+  "license": "CC-BY-4.0",
+  "license_url": "https://github.com/PolyAI-LDN/task-specific-datasets/blob/master/LICENSE",
+  "citation": "Casanueva et al. Efficient Intent Detection with Dual Sentence Encoders (2020). https://doi.org/10.18653/v1/2020.nlp4convai-1.5",
+  "official_train_rows": 10003,
+  "official_test_rows": 3080,
+  "classes": 77,
+  "train_blob_sha": "98e2543cf482d0dca7bfb175ebe35d98efad95be",
+  "train_sha256": "b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b",
+  "test_blob_sha": "799687a8367359432985b8b13d85a2baf73f92dd",
+  "official_test_status": "not evaluated",
+  "redistribution": "Source data excluded from project Git; obtain from original source; preserve attribution."
+}

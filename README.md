@@ -1,6 +1,6 @@
 # TransformerBench AI — Research Project
 
-**Status:** Research design and implementation in progress. **No empirical claims have been validated yet.**
+**Status:** Classical exploratory pilot executed; final scientific validation pending. No transformer or official-test claims.
 
 This repository develops a reproducible study of transformer text classification across accuracy, robustness, calibration and inference cost. The primary methodological question is whether a resource-constrained model-selection policy provides meaningful benefits over static alternatives under controlled perturbations and deployment budgets.
 
@@ -40,3 +40,16 @@ python src/baselines/tfidf_baseline.py --input-csv path/to/labeled.csv --output-
 ```
 
 See `docs/RESEARCH_PROTOCOL.md` for the design and `docs/AUTHORSHIP.md` for the required three-author approvals. No repository release, publication or production deployment is authorized by this initialization.
+
+## Exploratory milestone: BANKING77 classical baselines
+
+**Not final manuscript results.** The checksum-verified official training file was internally partitioned; the official test set was not evaluated. See [pilot report](docs/PILOT_REPORT.md), [protocol v0.2](docs/RESEARCH_PROTOCOL_V02.md), [scoping literature review](docs/literature_review.md) and [model/data manifest](data/manifests/banking77.json).
+
+```bash
+python -m pip install -r requirements.txt
+python -m unittest discover -s tests -v
+# Obtain original CSV from the dataset manifest; checksum checked by loader.
+python -m experiments.run_banking77_pilot --input data/raw/banking77-train.csv --output results/local-reproduction
+```
+
+The [GPU pilot notebook](notebooks/00_banking77_transformer_pilot.ipynb) is prepared for Colab; transformer training and routing efficacy have **not** been measured. Use the pinned revision trainer, inspect results, then freeze confirmatory protocol before official testing.

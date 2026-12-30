@@ -8,3 +8,9 @@ models/
 checkpoints/
 results/local-*
 .DS_Store
+*.pt
+*.safetensors
+*.npz
+results/local-*/
+private/
+paper/private/

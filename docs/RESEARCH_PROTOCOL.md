@@ -46,3 +46,6 @@ Stage A: reproducible code and synthetic smoke tests. Stage B: frozen datasets a
 
 ## Novelty warning
 The September 2026 paper *Calibration-Aware Uncertainty Cascades for Efficient Heterogeneous Model Collaboration* (arXiv:2609.11446) already describes post-hoc calibrated cascades on language benchmarks. Do not claim calibrated cascades are new. The possible contribution must be narrowed to independently verifiable robustness/resource constraints or another demonstrably distinct method after full paper comparison.
+
+## Subsequent milestone
+See [protocol v0.2](RESEARCH_PROTOCOL_V02.md), [pilot report](PILOT_REPORT.md) and [scoping review](literature_review.md). The v0.1 status above describes initialization. The v0.2 classical exploratory pilot has now run; transformer studies and formal novelty remain pending.
