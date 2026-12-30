@@ -14,3 +14,8 @@ results/local-*
 results/local-*/
 private/
 paper/private/
+
+lab/node_modules/
+lab/.next/
+lab/out/
+lab/test-results/
