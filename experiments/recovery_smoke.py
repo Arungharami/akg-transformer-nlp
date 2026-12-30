@@ -9,7 +9,7 @@ import numpy as np
 
 def smoke():
     import torch
-    from transformers import DistilBertConfig, DistilBertForSequenceClassification, BertTokenizerFast
+    from transformers import DistilBertConfig, DistilBertForSequenceClassification, DistilBertTokenizerFast
     import transformers
     from experiments import train_transformer_pilot as trainer, recovery
     torch.set_num_threads(1)
@@ -18,7 +18,7 @@ def smoke():
         root=Path(directory)
         vocab=root/'vocab.txt'
         vocab.write_text('[PAD]\n[UNK]\n[CLS]\n[SEP]\n[MASK]\nred\nblue\nitem\n')
-        tok=BertTokenizerFast(vocab_file=str(vocab))
+        tok=DistilBertTokenizerFast(vocab_file=str(vocab))
         def fresh(*args,**kwargs):
             return DistilBertForSequenceClassification(DistilBertConfig(
                 vocab_size=len(tok),dim=12,n_layers=1,n_heads=2,hidden_dim=16,num_labels=2,

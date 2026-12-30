@@ -34,4 +34,4 @@ Run notebooks/TAIF_V4_MASTER.ipynb in a clean GPU environment. For a software ch
 
 ## Scope
 
-AG News and IMDb, other encoders, independent base seeds, expert review, external reproduction and production recommendations remain open. Verify licenses, pin a release and design train-only adapters before loading any additional task. Do not reuse the BANKING77 label mapping. No official evaluation is authorized by this protocol.
+AG News and IMDb, other encoders, independent base seeds, expert review, external reproduction and production recommendations remain open. Optional train-only adapters in src/transformerbench/datasets.py require the datasets package and an independently verified revision and terms record. The Hub tags for fancyzhx/ag_news and stanfordnlp/imdb were unknown and other respectively. No rights clearance is inferred. Only synthetic fixture partitions were tested. Do not reuse the BANKING77 label mapping. No official evaluation is authorized by this protocol.
