@@ -1,0 +1,9 @@
+{
+  "reproduction": "matched",
+  "classical_routing": "executed",
+  "paired_transformer_replay": "implemented, GPU outputs pending",
+  "transformer_training": "blocked locally",
+  "website": "static exploratory viewer",
+  "official_test": "unused",
+  "publication": "pending"
+}
