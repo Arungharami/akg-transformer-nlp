@@ -46,3 +46,15 @@ Stage A: reproducible code and synthetic smoke tests. Stage B: frozen datasets a
 
 ## Novelty warning
 The September 2026 paper *Calibration-Aware Uncertainty Cascades for Efficient Heterogeneous Model Collaboration* (arXiv:2609.11446) already describes post-hoc calibrated cascades on language benchmarks. Do not claim calibrated cascades are new. The possible contribution must be narrowed to independently verifiable robustness/resource constraints or another demonstrably distinct method after full paper comparison.
+
+## Predeclared pilot decision criteria
+
+- **Primary outcome:** macro-F1 on the frozen held-out test partition.
+- **Secondary cost outcome:** mean end-to-end batch-one latency and strong-model invocation rate.
+- **Proposed non-inferiority margin:** adaptive macro-F1 no more than 0.01 absolute below strong-only macro-F1.
+- **Proposed minimum coverage:** 95 percent of evaluated examples receive a label.
+- **Calibration:** fit temperature and routing thresholds only on the designated calibration partition; no held-out test labels may be used for tuning.
+- **Statistics:** paired bootstrap for test examples within one seed, independent-seed mean and confidence intervals, Holm correction for predeclared hypotheses.
+- **Constraint rule:** report infeasibility without changing budgets after test evaluation.
+- **Decision:** require the margin and coverage constraints, with cost reduction evaluated separately as the primary resource benefit.
+- **Status:** these are proposed thresholds pending author approval before final test evaluation.

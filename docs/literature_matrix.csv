@@ -1,0 +1,6 @@
+paper_id,year,theme,objective,method,models,datasets,metrics,hardware,robustness,calibration,resource_constraints,limitations,relation
+vaswani2017,2017,Transformer architecture,Sequence modeling with attention,Transformer encoder-decoder,Transformer,"WMT","BLEU",,No,No,No,Architecture work predates deployment/cascade research,Foundation
+devlin2019,2019,Pretrained encoders,Transfer learning for NLP,Bidirectional masked pretraining,BERT,"GLUE","Accuracy/F1",,"No","No","No","Large checkpoints; dataset-agnostic","Strong encoder candidate
+sanh2019,2019,Efficient encoders,Knowledge distillation,Distilled BERT,DistilBERT,"GLUE","Accuracy/size/speed",,"No","No","Parameter/latency goals","Distillation details and deployment variance","Lightweight candidate
+guo2017,2017,Calibration,Modern neural network calibration,Temperature scaling and diagnostics,Various neural networks,"Image benchmarks","ECE/NLL/Brier",,"No","Yes","No","Image-focused; binning sensitivity","Calibration method
+g20,2026,Adaptive cascades,Heterogeneous model collaboration,Independent calibration and validation policy,Model pools,"Six language benchmarks","Accuracy/fallback cost",,"Partial","Yes","Deployment budgets","Under review; text breadth not published/completed","Close comparator

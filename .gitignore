@@ -3,6 +3,8 @@ __pycache__/
 .venv/
 .env
 .ipynb_checkpoints/
+node_modules/
+.next/
 data/raw/
 models/
 checkpoints/

@@ -1,0 +1,9 @@
+# Direct environment constraints for the current research scaffold.
+# Generate a complete transitive lock with `pip freeze > requirements.lock`
+# in a clean, documented Python environment for publication reproduction.
+numpy>=1.24,<3
+pandas>=2.0,<3
+scikit-learn>=1.4,<2
+scipy>=1.11,<2
+torch>=2.2
+psutil>=5.9,<8

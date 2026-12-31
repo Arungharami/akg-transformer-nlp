@@ -1,0 +1,20 @@
+experiment_id: transformerbench-pilot-v1
+status: planned
+seed: 42
+dataset:
+  name: ag-news
+  revision: to_be_verified
+  calibration_fraction: 0.15
+models:
+  lightweight: distilbert-base-uncased
+  strong: to_be_selected_from_validation
+training:
+  max_length: 256
+  batch_size: 16
+  epochs: 3
+  learning_rate: 2.0e-5
+adaptive:
+  quality_margin_macro_f1: -0.01
+  minimum_coverage: 0.95
+  p95_latency_budget_ms: null
+  peak_memory_budget_mb: null

@@ -1,0 +1,21 @@
+{
+  "title": "TransformerBench AI",
+  "upload_type": "software",
+  "description": "Reproducible research software for robustness-aware and uncertainty-calibrated transformer text classification. Publication and DOI metadata require author approval.",
+  "creators": [
+    {
+      "name": "Gharami, Arun Kumar",
+      "orcid": "0009-0001-5302-0377"
+    }
+  ],
+  "keywords": ["NLP", "transformers", "adaptive inference", "calibration", "robustness"],
+  "license": "MIT",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/Arungharami/akg-transformer-nlp",
+      "relation": "isSupplementedBy",
+      "resource_type": "software",
+      "scheme": "url"
+    }
+  ]
+}
