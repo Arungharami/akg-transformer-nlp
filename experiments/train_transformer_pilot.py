@@ -1,5 +1,6 @@
 """GPU-ready exploratory trainer. Not executed in the original CPU-only environment."""
 import argparse
+from experiments import recovery as rec
 import hashlib
 import json
 import pathlib
@@ -30,7 +31,11 @@ def main():
     parser.add_argument("--lr",type=float,default=2e-5)
     parser.add_argument("--allow-cpu",action="store_true")
     parser.add_argument("--resume",action="store_true")
+    parser.add_argument("--commit", default="local")
     a=parser.parse_args()
+    if a.commit != 'local' and not re.fullmatch('[a-f0-9]{40}',a.commit):
+        parser.error("Invalid commit")
+
     if not re.fullmatch(r"[a-f0-9]{40}",a.revision):
         parser.error("Use an immutable 40-character checkpoint revision")
     if min(a.epochs,a.batch_size,a.max_length)<=0 or a.lr<=0:
@@ -55,7 +60,12 @@ def main():
     config.update({"dataset_sha256":audit["source_sha256"],"split_config_sha256":hashlib.sha256(pathlib.Path(a.config).read_bytes()).hexdigest(),
                    "torch":torch.__version__,"transformers":transformers.__version__,"device":str(device),
                    "gpu":torch.cuda.get_device_name(0) if device.type=="cuda" else None,"platform":platform.platform()})
-    out=pathlib.Path(a.output); out.mkdir(parents=True,exist_ok=True)
+    config.update(commit=a.commit, precision="fp32", trainer=rec.digest(pathlib.Path(__file__)))
+    out=pathlib.Path(a.output)
+    if a.commit != "local":
+        out=out/rec.identity(config)
+        a.resume=(out/"run-config.json").exists()
+    out.mkdir(parents=True,exist_ok=True)
     config_path=out/"run-config.json"
     if a.resume:
         if not config_path.exists() or json.loads(config_path.read_text())!=config:
@@ -63,7 +73,28 @@ def main():
     else:
         if any(out.iterdir()):
             raise ValueError("Output directory must be empty for a fresh run")
-        config_path.write_text(json.dumps(config,indent=2))
+        rec.write(config_path,config)
+        rec.status(out,'CREATED')
+    rec.status(out,'VALIDATING')
+    if rec.complete(out,config):
+        rec.status(out,'COMPLETED')
+        print("VERIFIED",out)
+        return
+    try:
+        train(a, out, config, classes, label_map, device, parts, cfg)
+        rec.write(out/'manifest.json',rec.inventory(out))
+        rec.status(out,'COMPLETED')
+        print("VERIFIED",out)
+    except BaseException as exc:
+        rec.status(out,'INTERRUPTED' if isinstance(exc,KeyboardInterrupt) else 'FAILED')
+        raise
+
+
+def train(a,out,config,classes,label_map,device,parts,cfg):
+    import torch
+    from torch.utils.data import DataLoader
+    from transformers import AutoTokenizer, AutoModelForSequenceClassification, get_linear_schedule_with_warmup
+    from sklearn.metrics import f1_score, accuracy_score
     tokenizer=AutoTokenizer.from_pretrained(a.model,revision=a.revision,trust_remote_code=False)
     model=AutoModelForSequenceClassification.from_pretrained(a.model,revision=a.revision,trust_remote_code=False,
         num_labels=len(classes),id2label=dict(enumerate(classes)),label2id=label_map).to(device)
@@ -84,19 +115,38 @@ def main():
     optimizer=torch.optim.AdamW(model.parameters(),lr=a.lr,weight_decay=.01)
     total_steps=len(train_loader(0))*a.epochs
     scheduler=get_linear_schedule_with_warmup(optimizer,num_warmup_steps=int(.1*total_steps),num_training_steps=total_steps)
-    checkpoint=out/"epoch.pt"; start_epoch=0; losses=[]; total_seconds=0.
-    if a.resume:
-        # Load only our own locally generated checkpoint; do not accept untrusted checkpoint files.
-        state=torch.load(checkpoint,map_location="cpu",weights_only=True)
+    start_epoch=skip=0
+    losses, partial, total_seconds=[], [], 0.
+    saved=rec.generations(out,config)
+    if saved:
+        state=torch.load(saved[0],map_location="cpu",weights_only=True)
+        random.setstate(state['python'])
+        key, values, pos, flag, cached=state['numpy']
+        np.random.set_state((key,np.array(values,dtype='uint32'),pos,flag,cached))
+        skip,partial=state['skip'],state['partial']
         model.load_state_dict(state["model"]); optimizer.load_state_dict(state["optimizer"])
         scheduler.load_state_dict(state["scheduler"]); start_epoch=state["next_epoch"]; losses=state["losses"]; total_seconds=state["total_seconds"]
         torch.set_rng_state(state["torch_rng"])
         if device.type=="cuda":
             torch.cuda.set_rng_state_all(state["cuda_rng"])
+    def persist(epoch,skip,partial,elapsed,step):
+        key,values,pos,flag,cached=np.random.get_state()
+        payload=dict(model=model.state_dict(),optimizer=optimizer.state_dict(),
+                     scheduler=scheduler.state_dict(),next_epoch=epoch,skip=skip,
+                     losses=losses,partial=partial,total_seconds=elapsed,python=random.getstate(),
+                     numpy=(key,values.tolist(),pos,flag,cached),torch_rng=torch.get_rng_state(),
+                     cuda_rng=torch.cuda.get_rng_state_all() if device.type=="cuda" else [])
+        rec.checkpoint(out,lambda path: torch.save(payload,path),step,config)
+        rec.status(out,'TRAINING')
+
+    rec.status(out,'TRAINING')
     for epoch in range(start_epoch,a.epochs):
         start=time.perf_counter()
-        model.train(); epoch_losses=[]
-        for batch in train_loader(epoch):
+        model.train(); epoch_losses=partial.copy()
+        loader=train_loader(epoch)
+        for n,batch in enumerate(loader,1):
+            if n<=skip:
+                continue
             batch={k:v.to(device) for k,v in batch.items()}
             optimizer.zero_grad(set_to_none=True)
             loss=model(**batch).loss
@@ -106,13 +156,12 @@ def main():
             torch.nn.utils.clip_grad_norm_(model.parameters(),1.0)
             optimizer.step(); scheduler.step()
             epoch_losses.append(float(loss.detach().cpu()))
+            if n%100==0 and n<len(loader):
+                persist(epoch,n,epoch_losses,total_seconds+time.perf_counter()-start,epoch*len(loader)+n)
+        skip,partial=0,[]
         total_seconds+=time.perf_counter()-start
         losses.append(float(np.mean(epoch_losses)))
-        temp=out/"epoch.tmp"
-        torch.save({"model":model.state_dict(),"optimizer":optimizer.state_dict(),"scheduler":scheduler.state_dict(),
-                    "next_epoch":epoch+1,"losses":losses,"total_seconds":total_seconds,
-                    "torch_rng":torch.get_rng_state(),"cuda_rng":torch.cuda.get_rng_state_all() if device.type=="cuda" else []},temp)
-        temp.replace(checkpoint)
+        persist(epoch+1,0,[],total_seconds,(epoch+1)*len(loader))
         print("Epoch",epoch+1,"loss",losses[-1],flush=True)
 
     def infer(part, docs=None):
@@ -123,6 +172,7 @@ def main():
                 output.append(model(**batch).logits.cpu().numpy())
         return np.concatenate(output)
 
+    rec.status(out,'EVALUATING')
     cal_logits=infer(parts["calibration"])
     temp=fit_temperature(cal_logits,parts["calibration"].label.map(label_map).to_numpy())
     arrays={"class_names":np.asarray(classes),"calibration_logits":cal_logits,
@@ -147,6 +197,7 @@ def main():
         result["scenarios"].append({"kind":kind,"severity":level,"accuracy":float(accuracy_score(y,pred)),
             "macro_f1":float(f1_score(y,pred,labels=np.arange(len(classes)),average="macro",zero_division=0)),
             "ece":met["ece"],"nll":met["nll"],"brier":met["brier_multiclass"],"aurc_step":met["aurc_step"]})
+    rec.status(out,'EXPORTING')
     np.savez_compressed(out/"logits.npz",**arrays)
     (out/"split-manifest.json").write_text(json.dumps(split_manifest(parts),sort_keys=True))
     (out/"summary.json").write_text(json.dumps(result,indent=2,allow_nan=False))

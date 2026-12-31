@@ -1,0 +1,28 @@
+name: Decision Studio
+on:
+  pull_request:
+    paths: ['lab/**','results/pilot/v4/**','.github/workflows/lab.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  production-build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: lab
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-fund
+      - run: npm run build
+      - run: npm audit --omit=dev --audit-level=high
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - run: npm test
+      - uses: actions/upload-artifact@v4
+        with:
+          name: taif-v4-static-preview
+          path: lab/out
+          retention-days: 14

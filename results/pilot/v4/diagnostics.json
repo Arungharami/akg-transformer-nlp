@@ -1,0 +1,124 @@
+{
+  "clean": [
+    {
+      "calls": 226,
+      "macro_f1": 0.868981585303626,
+      "split_seed": 42
+    },
+    {
+      "calls": 268,
+      "macro_f1": 0.8717290145974381,
+      "split_seed": 73
+    },
+    {
+      "calls": 298,
+      "macro_f1": 0.8696062786858645,
+      "split_seed": 101
+    },
+    {
+      "calls": 282,
+      "macro_f1": 0.8624502253057721,
+      "split_seed": 137
+    },
+    {
+      "calls": 248,
+      "macro_f1": 0.872521314154347,
+      "split_seed": 211
+    }
+  ],
+  "delete": [
+    {
+      "calls": 840,
+      "macro_f1": 0.534122660094027,
+      "split_seed": 42
+    },
+    {
+      "calls": 875,
+      "macro_f1": 0.5388149707002222,
+      "split_seed": 73
+    },
+    {
+      "calls": 924,
+      "macro_f1": 0.5426773916673133,
+      "split_seed": 101
+    },
+    {
+      "calls": 879,
+      "macro_f1": 0.5372246835694748,
+      "split_seed": 137
+    },
+    {
+      "calls": 849,
+      "macro_f1": 0.5312513259475009,
+      "split_seed": 211
+    }
+  ],
+  "repeat": [
+    {
+      "calls": 211,
+      "macro_f1": 0.4035016278170922,
+      "split_seed": 42
+    },
+    {
+      "calls": 0,
+      "macro_f1": 0.23217842168997704,
+      "split_seed": 73
+    },
+    {
+      "calls": 826,
+      "macro_f1": 0.745565489264422,
+      "split_seed": 101
+    },
+    {
+      "calls": 63,
+      "macro_f1": 0.2863295892391516,
+      "split_seed": 137
+    },
+    {
+      "calls": 548,
+      "macro_f1": 0.6194403621197172,
+      "split_seed": 211
+    }
+  ],
+  "swap": [
+    {
+      "calls": 336,
+      "macro_f1": 0.7831045803679979,
+      "split_seed": 42
+    },
+    {
+      "calls": 387,
+      "macro_f1": 0.7970252222191544,
+      "split_seed": 73
+    },
+    {
+      "calls": 418,
+      "macro_f1": 0.8002584410976744,
+      "split_seed": 101
+    },
+    {
+      "calls": 368,
+      "macro_f1": 0.7833654450237479,
+      "split_seed": 137
+    },
+    {
+      "calls": 354,
+      "macro_f1": 0.7986603876024586,
+      "split_seed": 211
+    }
+  ],
+  "train_class_range": [
+    23,
+    121
+  ],
+  "train_pilot_cosine_screen": {
+    "0.9": 75,
+    "0.95": 26,
+    "0.99": 5
+  },
+  "whitespace_tokens_p50_p95_max": [
+    10.0,
+    29.100000000000364,
+    79.0
+  ]
+}
