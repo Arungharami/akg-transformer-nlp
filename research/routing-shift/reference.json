@@ -1,0 +1,268 @@
+{
+  "achieved": 0.0,
+  "calibration": {
+    "brier_multiclass": 0.24569238998332957,
+    "ece": 0.020378268777577247,
+    "mean_confidence": 0.8159342105683078,
+    "nll": 0.5775906706383398
+  },
+  "changed_inputs": 0,
+  "comparisons": {
+    "confidence": {
+      "ci95": [
+        -0.009276090317248468,
+        0.012894418469778355
+      ],
+      "contrast": "four minus confidence",
+      "estimate": 0.002370785654877805,
+      "losses": 18,
+      "method": "paired stratified example bootstrap; one fitted seed only; exploratory",
+      "p_bonferroni": 1,
+      "resamples": 1000,
+      "wins": 19
+    },
+    "ridge": {
+      "ci95": [
+        -0.007989027199504641,
+        0.007644404702660297
+      ],
+      "contrast": "four minus ridge",
+      "estimate": -0.00018847863016469013,
+      "losses": 9,
+      "method": "paired stratified example bootstrap; one fitted seed only; exploratory",
+      "p_bonferroni": 1,
+      "resamples": 1000,
+      "wins": 9
+    },
+    "svm": {
+      "ci95": [
+        -0.030874573704246244,
+        -0.000739110458877247
+      ],
+      "contrast": "four minus svm",
+      "estimate": -0.014401065517105072,
+      "losses": 33,
+      "method": "paired stratified example bootstrap; one fitted seed only; exploratory",
+      "p_bonferroni": 0.8020454121846313,
+      "resamples": 1000,
+      "wins": 21
+    }
+  },
+  "correction_mse": 0.07459597731937334,
+  "delta_rate": 0.0,
+  "harm_mse": 0.03576189324283372,
+  "kind": "clean",
+  "policies": {
+    "confidence": {
+      "accuracy": 0.8681318681318682,
+      "both_right": 101,
+      "both_wrong": 56,
+      "escalations": 252,
+      "fixed": 68,
+      "harmed": 27,
+      "macro_f1": 0.8666107996487482,
+      "n": 1001
+    },
+    "entropy": {
+      "accuracy": 0.8631368631368631,
+      "both_right": 114,
+      "both_wrong": 55,
+      "escalations": 253,
+      "fixed": 60,
+      "harmed": 24,
+      "macro_f1": 0.862338775608168,
+      "n": 1001
+    },
+    "four": {
+      "accuracy": 0.8691308691308691,
+      "both_right": 99,
+      "both_wrong": 51,
+      "escalations": 226,
+      "fixed": 59,
+      "harmed": 17,
+      "macro_f1": 0.868981585303626,
+      "n": 1001
+    },
+    "margin": {
+      "accuracy": 0.8731268731268731,
+      "both_right": 86,
+      "both_wrong": 50,
+      "escalations": 226,
+      "fixed": 68,
+      "harmed": 22,
+      "macro_f1": 0.8721458033534717,
+      "n": 1001
+    },
+    "nb": {
+      "accuracy": 0.8271728271728271,
+      "macro_f1": 0.8093221656519282,
+      "n": 1001
+    },
+    "random": {
+      "accuracy": 0.8411588411588412,
+      "both_right": 180,
+      "both_wrong": 18,
+      "escalations": 226,
+      "fixed": 21,
+      "harmed": 7,
+      "macro_f1": 0.8303763615358609,
+      "n": 1001
+    },
+    "ridge": {
+      "accuracy": 0.8691308691308691,
+      "both_right": 118,
+      "both_wrong": 50,
+      "escalations": 250,
+      "fixed": 62,
+      "harmed": 20,
+      "macro_f1": 0.8691700639337907,
+      "n": 1001
+    },
+    "svm": {
+      "accuracy": 0.8811188811188811,
+      "macro_f1": 0.8833826508207311,
+      "n": 1001
+    },
+    "uncertainty_only": {
+      "accuracy": 0.8661338661338661,
+      "both_right": 102,
+      "both_wrong": 56,
+      "escalations": 253,
+      "fixed": 67,
+      "harmed": 28,
+      "macro_f1": 0.8644279313050116,
+      "n": 1001
+    }
+  },
+  "reliability": [
+    {
+      "accuracy": 0.25,
+      "bin": 2,
+      "confidence": 0.17758676210539937,
+      "count": 8
+    },
+    {
+      "accuracy": 0.3333333333333333,
+      "bin": 3,
+      "confidence": 0.23620726787526772,
+      "count": 12
+    },
+    {
+      "accuracy": 0.3333333333333333,
+      "bin": 4,
+      "confidence": 0.2995056691915515,
+      "count": 30
+    },
+    {
+      "accuracy": 0.3870967741935484,
+      "bin": 5,
+      "confidence": 0.36874014839208125,
+      "count": 31
+    },
+    {
+      "accuracy": 0.5151515151515151,
+      "bin": 6,
+      "confidence": 0.4338819047653263,
+      "count": 33
+    },
+    {
+      "accuracy": 0.575,
+      "bin": 7,
+      "confidence": 0.4975880549832807,
+      "count": 40
+    },
+    {
+      "accuracy": 0.5490196078431373,
+      "bin": 8,
+      "confidence": 0.5707274222774802,
+      "count": 51
+    },
+    {
+      "accuracy": 0.6888888888888889,
+      "bin": 9,
+      "confidence": 0.6389754442337465,
+      "count": 45
+    },
+    {
+      "accuracy": 0.717948717948718,
+      "bin": 10,
+      "confidence": 0.7004934420392147,
+      "count": 39
+    },
+    {
+      "accuracy": 0.7090909090909091,
+      "bin": 11,
+      "confidence": 0.7721326795720723,
+      "count": 55
+    },
+    {
+      "accuracy": 0.8548387096774194,
+      "bin": 12,
+      "confidence": 0.837739455549886,
+      "count": 62
+    },
+    {
+      "accuracy": 0.9130434782608695,
+      "bin": 13,
+      "confidence": 0.904834976146926,
+      "count": 92
+    },
+    {
+      "accuracy": 0.9880715705765407,
+      "bin": 14,
+      "confidence": 0.9841451780174315,
+      "count": 503
+    }
+  ],
+  "requested": 0.0,
+  "timing": {
+    "above_2ms": 0.5644355644355644,
+    "break_even": -1.5799109614141664,
+    "estimated_ms": 2.601349151848152,
+    "gate_ms": 0.779005016983017,
+    "methods": {
+      "four": {
+        "ci95": [
+          2.502545012594313,
+          2.7077981382548377
+        ],
+        "mean": 2.6051715754245754,
+        "n": 1001,
+        "p50": 2.15394,
+        "p90": 4.629325,
+        "p95": 5.555653,
+        "p99": 8.34445,
+        "requests_per_second": 383.8518773325039,
+        "std": 1.6566118024237444
+      },
+      "nb": {
+        "ci95": [
+          1.5763412377704917,
+          1.7204718091825557
+        ],
+        "mean": 1.6484065234765237,
+        "n": 1001,
+        "p50": 1.32488,
+        "p90": 2.958654,
+        "p95": 3.807645,
+        "p99": 6.069268,
+        "requests_per_second": 606.646470854155,
+        "std": 1.163287550057635
+      },
+      "svm": {
+        "ci95": [
+          0.8885460270519708,
+          0.993233287633344
+        ],
+        "mean": 0.9408896573426574,
+        "n": 1001,
+        "p50": 0.704222,
+        "p90": 1.675678,
+        "p95": 2.36601,
+        "p99": 4.221409,
+        "requests_per_second": 1062.8238839656153,
+        "std": 0.8449379315633337
+      }
+    }
+  }
+}

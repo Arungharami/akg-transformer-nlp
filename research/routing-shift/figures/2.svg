@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="547.2pt" height="176.4pt" viewBox="0 0 547.2 176.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-30T17:53:00.803982</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Routing shift study</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 176.4 
+L 547.2 176.4 
+L 547.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 9.494634 136.252665 
+L 96.086557 136.252665 
+Q 102.580952 136.252665 102.580952 134.20787 
+L 102.580952 79.680024 
+Q 102.580952 77.63523 96.086557 77.63523 
+L 9.494634 77.63523 
+Q 3.00024 77.63523 3.00024 79.680024 
+L 3.00024 134.20787 
+Q 3.00024 136.252665 9.494634 136.252665 
+z
+" clip-path="url(#p6a700dedd9)" style="fill: #12324b"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 118.816937 136.252665 
+L 205.40886 136.252665 
+Q 211.903255 136.252665 211.903255 134.20787 
+L 211.903255 79.680024 
+Q 211.903255 77.63523 205.40886 77.63523 
+L 118.816937 77.63523 
+Q 112.322543 77.63523 112.322543 79.680024 
+L 112.322543 134.20787 
+Q 112.322543 136.252665 118.816937 136.252665 
+z
+" clip-path="url(#p6a700dedd9)" style="fill: #00776e"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 228.13924 136.252665 
+L 314.731164 136.252665 
+Q 321.225558 136.252665 321.225558 134.20787 
+L 321.225558 79.680024 
+Q 321.225558 77.63523 314.731164 77.63523 
+L 228.13924 77.63523 
+Q 221.644846 77.63523 221.644846 79.680024 
+L 221.644846 134.20787 
+Q 221.644846 136.252665 228.13924 136.252665 
+z
+" clip-path="url(#p6a700dedd9)" style="fill: #3062b6"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 337.461543 136.252665 
+L 424.053467 136.252665 
+Q 430.547861 136.252665 430.547861 134.20787 
+L 430.547861 79.680024 
+Q 430.547861 77.63523 424.053467 77.63523 
+L 337.461543 77.63523 
+Q 330.967149 77.63523 330.967149 79.680024 
+L 330.967149 134.20787 
+Q 330.967149 136.252665 337.461543 136.252665 
+z
+" clip-path="url(#p6a700dedd9)" style="fill: #b94a26"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 446.783846 136.252665 
+L 533.37577 136.252665 
+Q 539.870164 136.252665 539.870164 134.20787 
+L 539.870164 79.680024 
+Q 539.870164 77.63523 533.37577 77.63523 
+L 446.783846 77.63523 
+Q 440.289452 77.63523 440.289452 79.680024 
+L 440.289452 134.20787 
+Q 440.289452 136.252665 446.783846 136.252665 
+z
+" clip-path="url(#p6a700dedd9)" style="fill: #546a7a"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #ffffff" transform="translate(23.224971 104.104416)">Fit models</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #ffffff" transform="translate(36.975752 115.302228)">6,499</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 271.635707 35.747533 
+Q 163.196579 56.249848 56.405307 76.440607 
+" style="fill: none; stroke: #546a7a; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 60.707228 77.662686 
+L 56.405307 76.440607 
+L 59.964123 73.732318 
+" style="fill: none; stroke: #546a7a; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #ffffff" transform="translate(136.441024 104.104416)">Calibrate</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #ffffff" transform="translate(146.298055 115.302228)">1,499</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 271.725324 36.078147 
+Q 217.854068 56.250982 165.553361 75.835703 
+" style="fill: none; stroke: #546a7a; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 170.000704 76.305958 
+L 165.553361 75.835703 
+L 168.597972 72.559982 
+" style="fill: none; stroke: #546a7a; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #ffffff" transform="translate(249.440671 104.065353)">Fit gate</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #ffffff" transform="translate(260.998483 115.341291)">500</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 273.496543 37.371302 
+Q 272.517582 56.250452 271.625467 73.4548 
+" style="fill: none; stroke: #546a7a; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 273.829921 69.563736 
+L 271.625467 73.4548 
+L 269.835288 69.356598 
+" style="fill: none; stroke: #546a7a; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #ffffff" transform="translate(348.947349 104.104416)">Tune cutoff</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #ffffff" transform="translate(370.320786 115.302228)">500</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 275.460737 36.10108 
+Q 327.178841 56.250124 377.334298 75.790372 
+" style="fill: none; stroke: #546a7a; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 374.3332 72.47474 
+L 377.334298 75.790372 
+L 372.881134 76.20187 
+" style="fill: none; stroke: #546a7a; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #ffffff" transform="translate(465.601683 104.104416)">Evaluate</text>
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; fill: #ffffff" transform="translate(474.264964 115.302228)">1,001</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 275.565416 35.755177 
+Q 381.84228 56.250548 486.472434 76.428353 
+" style="fill: none; stroke: #546a7a; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 482.923522 73.707099 
+L 486.472434 76.428353 
+L 482.166083 77.63473 
+" style="fill: none; stroke: #546a7a; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #12324b" x="273.6" y="16.632202" transform="rotate(-0 273.6 16.632202)">9,999 distinct normalized training examples</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #12324b" x="273.6" y="166.583779" transform="rotate(-0 273.6 166.583779)">Only the fit-gate and tune-cutoff partitions change between splits.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6a700dedd9">
+   <rect x="3.00024" y="3.00024" width="541.19952" height="170.39952"/>
+  </clipPath>
+ </defs>
+</svg>

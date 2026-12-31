@@ -1,4 +1,15 @@
-# TransformerBench AI — Research Project
+# When Clean Routing Thresholds Fail Under Character Noise
+
+**Arun Kumar Gharami** · Research software · MIT
+
+[Run the study](research/routing-shift/README.md) · [Budget results](research/routing-shift/results.csv) · [Variance decomposition](research/routing-shift/variation.csv) · [Matched comparisons](research/routing-shift/paired.csv)
+
+![Call dispersion as letter repetition increases](research/routing-shift/figures/5.svg)
+
+How much of a routing advantage survives an equal number of calls? This research branch compares five policies on 1,001 internal BANKING77 examples. It also crosses 40 bootstrap fits with 40 tuning samples. Under heavy letter repetition, variation in the fitted router dominates the observed variation in demand. On clean text the cutoff sample matters more. The percentages describe this resampling design.
+
+The classifiers are classical. The repository also contains earlier transformer workflow development. No pretrained transformer benchmark, external test, publication or DOI is claimed.
+
 ## V4 research preview
 
 [Experiment protocol](docs/V4_EXPERIMENTAL_PROTOCOL.md) · [Colab notebook](notebooks/TAIF_V4_MASTER.ipynb) · [Next.js lab](lab) · [Evidence](results/pilot/v4) · [Limitations](docs/V4_STATUS.json)
@@ -12,7 +23,7 @@ This repository develops a reproducible study of transformer text classification
 
 ## Publication and authorship
 
-**Three-author research project.** Author 1: Arun Kumar Gharami (name supplied by project owner). **Author 2: to be confirmed. Author 3: to be confirmed.** Final authorship order, affiliations, ORCIDs and contributions must be approved by all three authors before submission or DOI registration. Git commit history alone does not establish scholarly authorship. See `docs/AUTHORSHIP.md`.
+Arun Kumar Gharami is the sole author of this study.
 
 ## Research milestones
 
@@ -24,7 +35,7 @@ This repository develops a reproducible study of transformer text classification
 6. Measure calibration (NLL, Brier score, ECE, risk-coverage) and evaluate confidence-based cascades against strong-only, small-only and randomized or fixed-budget baselines.
 7. Benchmark end-to-end CPU/GPU batch-one latency, throughput, peak memory and model-loading costs. Report both warm and cold deployment assumptions.
 8. Repeat independent runs and report uncertainty intervals, paired tests, effect sizes and multiple-comparison handling.
-9. Draft manuscript from frozen validated tables, obtain all three authors' approvals, then prepare peer-review and Zenodo packages.
+9. Draft manuscript from frozen validated tables, verify all claims, then prepare peer-review and Zenodo packages.
 
 ## Experimental integrity
 
@@ -45,7 +56,7 @@ python src/baselines/tfidf_baseline.py --smoke-test
 python src/baselines/tfidf_baseline.py --input-csv path/to/labeled.csv --output-json results/local-baseline.json
 ```
 
-See `docs/RESEARCH_PROTOCOL.md` for the design and `docs/AUTHORSHIP.md` for the required three-author approvals. No repository release, publication or production deployment is authorized by this initialization.
+See `docs/RESEARCH_PROTOCOL.md` for the design and `docs/AUTHORSHIP.md` for attribution. No repository release, publication or production deployment is authorized by this initialization.
 
 ## Exploratory milestone: BANKING77 classical baselines
 
@@ -73,3 +84,4 @@ python -m experiments.build_lab
 ```
 
 Open website/index.html locally. The viewer reads the reviewed aggregate snapshot in results/pilot/v3 at build time. New runs stay separate. See the notebook for the two-encoder replay. The CPU measurements below apply only to classical models.
+

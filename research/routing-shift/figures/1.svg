@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="547.2pt" height="158.4pt" viewBox="0 0 547.2 158.4" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-30T17:53:00.108532</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Routing shift study</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 158.4 
+L 547.2 158.4 
+L 547.2 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 13.82423 99.316737 
+L 100.416154 99.316737 
+Q 106.910548 99.316737 106.910548 97.487942 
+L 106.910548 59.388062 
+Q 106.910548 57.559268 100.416154 57.559268 
+L 13.82423 57.559268 
+Q 7.329836 57.559268 7.329836 59.388062 
+L 7.329836 97.487942 
+Q 7.329836 99.316737 13.82423 99.316737 
+z
+" clip-path="url(#p74ea9d661c)" style="fill: #12324b"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 135.594122 99.316737 
+L 222.186046 99.316737 
+Q 228.68044 99.316737 228.68044 97.487942 
+L 228.68044 59.388062 
+Q 228.68044 57.559268 222.186046 57.559268 
+L 135.594122 57.559268 
+Q 129.099728 57.559268 129.099728 59.388062 
+L 129.099728 97.487942 
+Q 129.099728 99.316737 135.594122 99.316737 
+z
+" clip-path="url(#p74ea9d661c)" style="fill: #12324b"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 257.364014 99.316737 
+L 343.955938 99.316737 
+Q 350.450332 99.316737 350.450332 97.487942 
+L 350.450332 59.388062 
+Q 350.450332 57.559268 343.955938 57.559268 
+L 257.364014 57.559268 
+Q 250.86962 57.559268 250.86962 59.388062 
+L 250.86962 97.487942 
+Q 250.86962 99.316737 257.364014 99.316737 
+z
+" clip-path="url(#p74ea9d661c)" style="fill: #12324b"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 381.839904 50.54889 
+L 533.37577 50.54889 
+Q 539.870164 50.54889 539.870164 48.720096 
+L 539.870164 15.192202 
+Q 539.870164 13.363407 533.37577 13.363407 
+L 381.839904 13.363407 
+Q 375.34551 13.363407 375.34551 15.192202 
+L 375.34551 48.720096 
+Q 375.34551 50.54889 381.839904 50.54889 
+z
+" clip-path="url(#p74ea9d661c)" style="fill: #00776e"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 381.839904 145.036593 
+L 533.37577 145.036593 
+Q 539.870164 145.036593 539.870164 143.207798 
+L 539.870164 109.679904 
+Q 539.870164 107.85111 533.37577 107.85111 
+L 381.839904 107.85111 
+Q 375.34551 107.85111 375.34551 109.679904 
+L 375.34551 143.207798 
+Q 375.34551 145.036593 381.839904 145.036593 
+z
+" clip-path="url(#p74ea9d661c)" style="fill: #3062b6"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="57.120192" y="81.197377" transform="rotate(-0 57.120192 81.197377)">Request</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="178.890084" y="81.197377" transform="rotate(-0 178.890084 81.197377)">Word NB</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="300.659976" y="81.158315" transform="rotate(-0 300.659976 81.158315)">Gain gate</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 107.828579 79.2 
+Q 116.652229 79.2 123.798827 79.2 
+" style="fill: none; stroke: #546a7a; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 119.798827 77.2 
+L 123.798827 79.2 
+L 119.798827 81.2 
+" style="fill: none; stroke: #546a7a; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 229.598801 79.2 
+Q 239.775355 79.2 248.274857 79.2 
+" style="fill: none; stroke: #546a7a; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 244.274857 77.2 
+L 248.274857 79.2 
+L 244.274857 81.2 
+" style="fill: none; stroke: #546a7a; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="457.607837" y="34.715524" transform="rotate(-0 457.607837 34.715524)">Keep first prediction</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 350.36055 77.466995 
+Q 362.897034 55.579622 374.599994 35.147495 
+" style="fill: none; stroke: #546a7a; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 370.876442 37.624421 
+L 374.599994 35.147495 
+L 374.347404 39.612492 
+" style="fill: none; stroke: #546a7a; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 10px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #ffffff" x="457.607837" y="129.203226" transform="rotate(-0 457.607837 129.203226)">Call character SVM</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 350.36055 80.933005 
+Q 362.897034 102.820378 374.599994 123.252505 
+" style="fill: none; stroke: #546a7a; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 374.347404 118.787508 
+L 374.599994 123.252505 
+L 370.876442 120.775579 
+" style="fill: none; stroke: #546a7a; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans', 'Bitstream Vera Sans', 'Computer Modern Sans Serif', 'Lucida Grande', 'Verdana', 'Geneva', 'Lucid', 'Arial', 'Helvetica', 'Avant Garde', sans-serif; text-anchor: middle; fill: #12324b" x="300.659976" y="127.967846" transform="rotate(-0 300.659976 127.967846)">Cutoff or rank</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p74ea9d661c">
+   <rect x="3.00024" y="3.00024" width="541.19952" height="152.39952"/>
+  </clipPath>
+ </defs>
+</svg>

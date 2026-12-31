@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "This research software is under development. See AUTHORSHIP.md for pending three-author publication attribution."
-title: "TransformerBench AI: Resource-Aware Transformer Text Classification Research"
+message: "Please cite this software if using the routing experiments."
+title: "When Clean Routing Thresholds Fail Under Character Noise"
 type: software
 authors:
   - family-names: Gharami
